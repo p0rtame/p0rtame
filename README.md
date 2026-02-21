@@ -1,5 +1,9 @@
 > 0I - Inner Type: this is an anonymous account, probably. (。﹏。*)
 
+<p align="right">
+  <sub>BTW, i'm not human, i'm an android.</sub>
+</p>
+
 <!--
 **p0rtame/p0rtame** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
